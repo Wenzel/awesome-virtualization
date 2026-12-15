@@ -236,6 +236,8 @@ Projects that put a virtualization boundary around containers and single process
 - [libkrun](https://github.com/libkrun/libkrun) - 2020. Library that embeds a minimal KVM or Hypervisor.framework VMM in a process, used by `crun` and Podman.
 - [go-microvm](https://github.com/stacklok/go-microvm) - Stacklok, 2026. Go framework that runs OCI container images as microVMs through libkrun.
 
+- [Gold VM Manager](https://github.com/wbw20000/gold-vm-manager) - 2025. Open-source macOS GUI that manages Tart VMs on Apple Silicon (Virtualization.framework front-end for the Hypervisor.framework stack).
+
 ## Introspection and debugging
 
 ### Tools
