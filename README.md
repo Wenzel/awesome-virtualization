@@ -301,6 +301,7 @@ Projects that put a virtualization boundary around containers and single process
 - [Wandering through the Shady Corners of VMware Workstation/Fusion](https://web.archive.org/web/20201111232031/https://comsecuris.com/blog/posts/vmware_vgpu_shader_vulnerabilities/) - Comsecuris. Vulnerabilities in the virtual GPU shader translator.
 - [Control Register Access Exiting and Crashing VMware](https://howtohypervise.blogspot.com/2018/10/control-register-access-exiting-and.html) - How to Hypervise, 2018. A nested virtualization bug found while writing a hypervisor.
 - [VMSA-2025-0004](https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/25390) - Broadcom, 2025. Advisory for the three-bug ESXi escape chain (CVE-2025-22224, 22225, 22226) exploited in the wild.
+- * [VMware-Converter-Helper](https://github.com/nyomisellers/VMware-vCenter-Converter) - Windows helper utility and PowerShell scripts to automate VMware vCenter Converter Standalone P2V/V2V migrations and pre-conversion checks.
 
 #### VirtualBox
 
