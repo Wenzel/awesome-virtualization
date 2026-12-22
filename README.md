@@ -208,6 +208,7 @@ Small enough to read in full. Many are no longer maintained and may not build on
 - [crosvm](https://github.com/google/crosvm) - Google, 2017. The ChromeOS and Android VMM, where the Rust VMM ecosystem started.
 - [rust-vmm](https://github.com/rust-vmm/community) - 2018. Shared Rust crates (KVM bindings, virtio, guest memory) used by the three VMMs above.
 - [OpenVMM](https://github.com/microsoft/openvmm) - Microsoft, 2024. Rust VMM that also runs as OpenHCL, the paravisor used for Azure confidential VMs.
+- [virtax](https://github.com/boxd-sh/virtax) - boxd, 2026. Rust VMM on KVM, built with rust-vmm crates, that keeps guest memory in its own host kernel module to fork running VMs copy-on-write; the core of a source-available VM platform.
 - [uhyve](https://github.com/hermit-os/uhyve) - 2019. Minimal hypervisor for the Hermit unikernel.
 - [Android pKVM](https://source.android.com/docs/core/virtualization) - Google. Protected KVM on Arm64, which removes the host kernel from the guest's trusted computing base.
 - [NOVA](https://github.com/udosteinberg/NOVA) - Udo Steinberg, 2010. Microhypervisor with a small trusted computing base for x86 and Arm.
