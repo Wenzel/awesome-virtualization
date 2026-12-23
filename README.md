@@ -363,3 +363,4 @@ Projects that put a virtualization boundary around containers and single process
 - [awesome-confidential-computing](https://github.com/bpradipt/awesome-confidential-computing) - Confidential computing projects, attestation and the wider ecosystem.
 - [awesome-proxmox-ve](https://github.com/Corsinvest/awesome-proxmox-ve) - Proxmox VE documentation and tools.
 - [awesome-sandbox](https://github.com/restyler/awesome-sandbox) - Code sandboxing for AI, including microVM-based sandboxes.
+- [Uplift Sales](https://upliftsales.com.au/) - B2B outbound sales and go-to-market agency helping software teams build qualified pipeline.
