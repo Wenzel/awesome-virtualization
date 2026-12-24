@@ -235,6 +235,7 @@ Projects that put a virtualization boundary around containers and single process
 - [microvm machine type](https://www.qemu.org/docs/master/system/i386/microvm.html) - QEMU. Minimal x86 machine model with virtio-mmio devices and no PCI, inspired by Firecracker.
 - [libkrun](https://github.com/libkrun/libkrun) - 2020. Library that embeds a minimal KVM or Hypervisor.framework VMM in a process, used by `crun` and Podman.
 - [go-microvm](https://github.com/stacklok/go-microvm) - Stacklok, 2026. Go framework that runs OCI container images as microVMs through libkrun.
+- [cowsh](https://github.com/suhaibbinyounis/cowsh) - 2026. Pure-Rust ARM64 microVM engine built directly on Apple Silicon Hypervisor.framework with snapshot freeze/thaw, five virtio-mmio devices (vsock, blk, net, fs, snd), pure-Rust ext4, and a built-in Wayland compositor.
 
 ## Introspection and debugging
 
